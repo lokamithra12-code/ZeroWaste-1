@@ -48,3 +48,10 @@ ChatGPT assisted in creating and testing the source code, documentation, design 
 
 ## Appearance and accessibility update
 Both the landing page and workspace have labeled Light/Dark mode and Larger/Standard text controls. Preferences are saved in local storage when available; the choice follows the user between sections. The default remains light with standard text. Existing records and features are preserved.
+---
+
+## Latest Working Prototype
+
+The team has since developed an updated version using Base44.
+
+[Open the latest Zero Waste application](https://zero-waste-paradox.base44.app/)
